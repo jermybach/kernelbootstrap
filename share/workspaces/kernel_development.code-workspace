@@ -1,0 +1,20 @@
+{
+	"folders": [
+		{
+			"path": "/home/jeremy/upolymer"
+		}
+	],
+	"settings": {
+		"files.associations": {
+			"stdarg.h": "c",
+			"vga.h": "c",
+			"stddef.h": "c",
+			"stdio.h": "c",
+			"multiboot.h": "c",
+			"timer.h": "c",
+			"string.h": "c",
+			"memory.h": "c",
+			"heap.h": "c"
+		}
+	}
+}
